@@ -11,7 +11,7 @@ backend/.venv/
 # ==========================
 # Trained Models
 # ==========================
-backend/trained_models/
+# backend/trained_models/
 
 # ==========================
 # Dataset
