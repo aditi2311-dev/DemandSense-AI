@@ -1,8 +1,7 @@
 // API abstraction for the live FastAPI backend.
 // All UI calls go through this module so real endpoint wiring stays centralized.
 
-const BASE_URL = "http://127.0.0.1:8000";
-
+const BASE_URL = "https://demandsense-ai-4.onrender.com";
 async function request<T>(path: string, init?: RequestInit): Promise<T> {
   const response = await fetch(`${BASE_URL}${path}`, {
     ...init,
